@@ -7,22 +7,26 @@
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="keywords" content="Marko, Raatikka, web, portfolio">
+        <meta name="keywords" content="Tuul Oy, Tuul Ltd">
 
-        <meta property="og:title" content="Marko Raatikka">
+        <meta property="og:title" content="Tuul oy">
         <meta property="og:type" content="website">
-        <meta property="og:url" content="http://mmrko.me">
-        <meta property="og:site_name" content="mmrko.me">
-        <meta property="og:description" content="Marko's web portfolio">
-        <meta name="description" content="Marko's web portfolio">
+        <meta property="og:url" content="https://tuul.it">
+        <meta property="og:site_name" content="tuul.it">
+        <meta property="og:description" content="Tuul Oy – pick the best tool for the job">
+        <meta name="description" content="Tuul Oy – pick the best tool for the job">
 
-        <meta name="viewport" content="user-scalable=yes">
+        <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
 
         <title>
-            mmrko.me {{#if page.title}} | {{page.title}} {{/if}}
+            Tuul Oy {{#if page.title}} | {{page.title}} {{/if}}
         </title>
 
         <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jura:wght@300&family=Cantarell:wght@700&display=swap" rel="stylesheet">
 
         {{css-tags}}
 
@@ -39,6 +43,8 @@
     <body class="no-js">
 
         <script>document.body.classList.remove('no-js');</script>
+
+        {{>fonts/icomoon}}
 
         {{{yield}}}
 
