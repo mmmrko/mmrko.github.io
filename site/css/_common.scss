@@ -6,11 +6,12 @@ body {
   -webkit-font-smoothing:antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-family: 'Jura', sans-serif;
-  color:$black;
+  color:$white;
+  background: $light-black;
 }
 
 a {
-  color:$black;
+  color: $white;
   text-decoration:none;
 }
 
