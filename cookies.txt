@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+tuuloy.mydurable.com	TRUE	/	FALSE	1999999999	pt	NjUxZDNkNjhkZDhiNGJiZDM0ZWViNjZiOjE2OTY0MTgzMTEuMDE5OnByZXZpZXc%3D
+tuuloy.mydurable.com	TRUE	/	FALSE	1999999999	__cflb	02DiuH2r6T5i4sjob6PfyArX1T13RqXY51zT5GFEbiNsN
+tuuloy.mydurable.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+
