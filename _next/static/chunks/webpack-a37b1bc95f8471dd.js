@@ -237,7 +237,7 @@
         (n.tu = function (e) {
             return n.tt().createScriptURL(e);
         }),
-        (n.p = "/_next/"),
+        (n.p = "_next/"),
         (function () {
             var e = function (e) {
                     return new Promise(function (t, r) {
