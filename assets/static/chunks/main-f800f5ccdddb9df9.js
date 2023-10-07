@@ -1550,7 +1550,7 @@
                                 (window.__NEXT_DATA__ = L),
                                 (z = L.defaultLocale),
                                 (e = L.assetPrefix || ""),
-                                (r.p = "".concat(e, "_next/")),
+                                (r.p = "".concat(e, "assets/")),
                                 b.setConfig({
                                     serverRuntimeConfig: {},
                                     publicRuntimeConfig: L.runtimeConfig || {},
@@ -1621,7 +1621,7 @@
                                         imageSizes: [
                                             16, 32, 48, 64, 96, 128, 256, 384,
                                         ],
-                                        path: "_next/image",
+                                        path: "assets/image",
                                         loader: "default",
                                         dangerouslyAllowSVG: !1,
                                         unoptimized: !0,
@@ -2246,7 +2246,7 @@
                                             ".json"
                                         );
                                         return i.addBasePath(
-                                            "_next/data/"
+                                            "assets/data/"
                                                 .concat(t.buildId)
                                                 .concat(r)
                                                 .concat(v),
@@ -2837,7 +2837,7 @@
                             new Error("Failed to lookup route: ".concat(t))
                         );
                     var a = r[t].map(function (t) {
-                        return e + "_next/" + encodeURI(t);
+                        return e + "assets/" + encodeURI(t);
                     });
                     return {
                         scripts: a
@@ -3833,7 +3833,7 @@
             t.imageConfigDefault = {
                 deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
                 imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
-                path: "_next/image",
+                path: "assets/image",
                 loader: "default",
                 domains: [],
                 disableStaticImages: !1,
@@ -6602,7 +6602,10 @@
                     );
                     e.buildId &&
                         (t = o.addPathSuffix(
-                            a.addPathPrefix(t, "_next/data/".concat(e.buildId)),
+                            a.addPathPrefix(
+                                t,
+                                "assets/data/".concat(e.buildId)
+                            ),
                             "/" === e.pathname ? "index.json" : ".json"
                         ));
                     return (
@@ -6712,7 +6715,7 @@
                         (l.basePath = u));
                     if (
                         !0 === t.parseData &&
-                        l.pathname.startsWith("_next/data/") &&
+                        l.pathname.startsWith("assets/data/") &&
                         l.pathname.endsWith(".json")
                     ) {
                         var f = l.pathname
