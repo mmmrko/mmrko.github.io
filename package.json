@@ -10,7 +10,7 @@
     "broccoli-sass": "git://github.com:zavan/broccoli-sass.git#03adae6",
     "broccoli-taco": "git://github.com:moudy/broccoli-taco.git#86b1467",
     "broccoli-uglify-js": "^0.1.3",
-    "broccoli-autoprefixer": "^4.1.0",
+    "broccoli-autoprefixer": "^9.0.0",
     "broccoli-strip-debug": "^1.0.0",
     "gulp": "^3.8.10",
     "gulp-jshint": "^1.9.2",
